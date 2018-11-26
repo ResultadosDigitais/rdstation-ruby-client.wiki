@@ -32,7 +32,7 @@ end
 > { "error_type" => "UNAUTHORIZED", "error_message" => "Invalid token." }
 ```
 
-As you can see, the details is a hash containing some informations about the error. This hash will always return an `error_message` attribute, but there are some optional attributes that can be returned:
+As you can see, `details` is a hash containing some information about the error. This hash will always return an `error_message` attribute, but there are some optional attributes that can be returned:
 
 - `error_type`
 - `headers`
